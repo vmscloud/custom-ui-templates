@@ -19,7 +19,7 @@
     "@vmscloud/moz-ui-grid-wrapper": "^0.1.19",
     "axios": "^1.20.0",
     "dayjs": "^1.11.19",
-    "es-toolkit": "^1.44.0",
+    "es-toolkit": "^1.54.0",
     "file-saver": "^2.0.5",
     "gojs": "^2.3.13",
     "i18next": "^23.16.8",
